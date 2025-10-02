@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid for image</title>
+    <style>
+        body{
+            height: 100vh;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            align-content: center;
+            justify-content: center;
+        }
+
+     .gallery
+     {
+        display: grid;
+        grid-template-columns:1fr 1fr ;
+        grid-template-rows: auto;
+        gap:40px;
+        width: 100%;
+        background-color: aqua;
+        justify-content: center;
+        align-content: center;
+        margin: 20px;
+       
+       }
+
+     .prakash
+      {
+       text-align: center;
+       border-radius: 10px;
+       object-fit: cover;
+       background-color: aliceblue;
+       border-color: aquamarine;
+       }
+
+     .prakash img:hover
+      {
+       transform: scale(1.5);   
+       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+       transition: 0.5s  ease-in-out;
+     }
+     
+     img{
+        width: 200px;
+        height: 200px;
+     }
+    </style>
+</head>
+<body>
+    <h1>Responsive Image gallery</h1>
+    <div class="gallery">
+        <div class="prakash"><img src="responsive image1.jpg" alt="image"></div>
+        <div class="prakash"><img src="responsive images 2.png" alt="image"></div>
+       <div class="prakash"><img src="responsive image1.jpg" alt="image"></div>
+        <div class="prakash"><img src="responsive image1.jpg" alt="image"></div>
+        <div class="prakash"><img src="responsive image1.jpg" alt="image"></div>
+
+    </div>
+    
+</body>
+</html>

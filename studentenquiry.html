@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student enquiry</title>
+    <style>
+      body{ 
+        font-family: 'Courier New', Courier, monospace;
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+       
+        
+      }
+      .student{
+        background-color:white;
+        padding: 20px;
+     
+        width: 350px;
+      
+     
+      }
+      form
+      {
+        display: flex;
+        flex-direction: column;
+       
+      }
+     h2
+     {
+        color:yellowgreen;
+        text-align: center;
+     }
+    label
+    {
+        font-weight: bold;
+        font-size: medium;
+        font-style: initial;
+        margin-top: 10px;
+    }
+    input,select
+    {
+        padding: 10px;
+        border-radius: 5px;
+        margin-top:10px;
+    }
+   button{background-color:rgb(65, 178, 140));
+         padding: 10px;
+        border-radius: 5px;
+        margin top: 15px;
+    }
+    button:hover{
+    background-color:rgb(152, 152, 173);
+    cursor: pointer;
+
+    }
+    </style>
+</head>
+<body>
+    <div class="student">
+        <h2>Enquiry Form</h2>
+        <form >
+            <label> Student Name</label>
+            <input
+                  placeholder="Student Name" type="text">
+            <label for="name">Student ID</label>
+            <input type="text" name="name" id="name" placeholder="Student ID">
+            <label for="Phone">Phone Number</label>
+            <input type="tel" name="Phone" id="Phone" placeholder="+91..........">
+            <label for="Email">Email</label>
+            <input type="email" name="email" id="email" placeholder="Enter Your Email ID">
+            <label for="Department">Department</label>
+            <select name="Department" id="Department">
+                <option value="" disabled selected>Select an option</option>
+                <option value="Electronics Communication Engineering">Electronics Communication Engineering</option>
+                <option value="Electrical and Electronic Engineering">Electrical and Electronic Engineering</option>
+                <option value="Computer Science Engineering">Computer Science Engineering</option>
+                <option value="Mechanical Engineering">Mechanical Engineering</option>
+                <option value="Civil Engineering">Civil Engineering</option>
+            </select>
+            <button type="submit">Submit</button>
+            
+           
+
+        </form>
+    </div>
+    
+</body>
+</html>
+   
